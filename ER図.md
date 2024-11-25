@@ -2,9 +2,9 @@
 
 erDiagram
 users ||--|{ user_categories: ""
-users ||--|{ user_quizzes: ""
+users ||--|{ user_questions: ""
 categories ||--|{ user_categories: ""
-categories ||--|{ quizzes: ""
+categories ||--|{ questions: ""
 
 
     users {
