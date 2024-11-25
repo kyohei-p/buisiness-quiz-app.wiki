@@ -3,18 +3,18 @@
 erDiagram
 users ||--|{ user_categories: ""
 users ||--|{ questions: ""
+users ||--|{ quiz_answers: ""
+users ||--|{ user_answers: ""
+users ||--|{ ranks: ""
+users ||--|{ inquiries: ""
 categories ||--|{ user_categories: ""
 categories ||--|{ questions: ""
 categories ||--|{ category_questions: ""
 questions ||--|{ category_questions: ""
-quiz_answers ||--|{ users: ""
-quiz_answers ||--|{ questions: ""
-user_answers ||--|{ users: ""
-user_answers ||--|{ questions: ""
-ranks ||--|{ users: ""
-ranks ||--|{ user_answers: ""
-inquiries ||--|{ users: ""
-inquiries ||--|{ questions: ""
+questions ||--|{ quiz_answers: ""
+questions ||--|{ user_answers: ""
+questions ||--|{ inquiries: ""
+user_answers ||--|{ ranks: ""
 
     users {
         int id PK
