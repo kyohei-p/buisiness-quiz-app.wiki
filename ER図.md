@@ -2,7 +2,7 @@
 
 erDiagram
 users ||--|{ user_categories: ""
-users ||--|{ user_questions: ""
+users ||--|{ questions: ""
 categories ||--|{ user_categories: ""
 categories ||--|{ questions: ""
 categories ||--|{ category_questions: ""
