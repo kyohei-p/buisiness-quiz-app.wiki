@@ -2,10 +2,11 @@
 
 erDiagram
 users ||--|{ user_categories: ""
+users ||--|{ user_questions: ""
 categories ||--|{ user_categories: ""
 categories ||--|{ questions: ""
 categories ||--|{ category_questions: ""
-
+questions ||--|{ category_questions: ""
 
     users {
         int id PK
